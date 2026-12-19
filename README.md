@@ -1,7 +1,7 @@
 # Primes
 A tool for working with prime numbers.
 
-![alt text](https://github.com/RoyalXXX/primes/blob/main/screenshot.png)
+![alt text](https://github.com/RoyalXXX/primes/blob/main/_scr.png)
 
 When calculating prime numbers, highly efficient algorithms are usually employed, often based on sieves (such as the sieve of Eratosthenes). Yet even these algorithms struggle with very large primes, as memory usage grows rapidly when building a sieve. A partial remedy is the use of segmented sieve algorithms, though they too lose efficiency when constructing extremely large sieves.
 
